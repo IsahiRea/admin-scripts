@@ -1,0 +1,7 @@
+{
+  "defaultOU": "OU=Users,DC=example,DC=com",
+  "defaultGroups": ["Domain Users", "VPN Users"],
+  "passwordLength": 16,
+  "requirePasswordChange": true,
+  "emailDomain": "example.com"
+}

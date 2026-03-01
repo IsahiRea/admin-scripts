@@ -1,0 +1,6 @@
+{
+  "log_paths": ["/var/log/syslog", "/var/log/auth.log"],
+  "patterns": ["error", "failed", "denied"],
+  "output_format": "summary",
+  "output_file": "/tmp/log-report.txt"
+}

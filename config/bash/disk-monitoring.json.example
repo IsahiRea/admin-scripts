@@ -1,0 +1,6 @@
+{
+  "warning_threshold_percent": 80,
+  "critical_threshold_percent": 90,
+  "monitored_paths": ["/", "/home", "/var"],
+  "log_file": "/var/log/disk-monitor.log"
+}

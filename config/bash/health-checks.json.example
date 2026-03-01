@@ -1,0 +1,6 @@
+{
+  "services": ["sshd", "nginx", "docker"],
+  "cpu_warning_percent": 80,
+  "memory_warning_percent": 85,
+  "log_file": "/var/log/health-check.log"
+}

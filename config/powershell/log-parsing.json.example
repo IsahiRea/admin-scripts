@@ -1,0 +1,6 @@
+{
+  "logNames": ["Application", "System", "Security"],
+  "eventLevels": ["Error", "Warning"],
+  "hoursBack": 24,
+  "outputFile": "C:\\Logs\\log-report.txt"
+}

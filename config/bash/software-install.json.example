@@ -1,0 +1,5 @@
+{
+  "packages": ["curl", "git", "htop", "vim", "tmux"],
+  "update_first": true,
+  "log_file": "/var/log/software-install.log"
+}

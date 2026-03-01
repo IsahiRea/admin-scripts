@@ -1,0 +1,6 @@
+{
+  "services": ["Spooler", "W32Time", "WinRM"],
+  "cpuWarningPercent": 80,
+  "memoryWarningPercent": 85,
+  "logFile": "C:\\Logs\\health-check.log"
+}

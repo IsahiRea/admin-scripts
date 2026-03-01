@@ -1,0 +1,7 @@
+{
+  "default_shell": "/bin/bash",
+  "default_groups": ["users", "sudo"],
+  "home_base": "/home",
+  "create_home": true,
+  "password_expiry_days": 90
+}

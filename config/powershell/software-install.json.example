@@ -1,0 +1,5 @@
+{
+  "packages": ["git", "vscode", "7zip", "notepadplusplus", "firefox"],
+  "packageManager": "winget",
+  "logFile": "C:\\Logs\\software-install.log"
+}

@@ -1,0 +1,6 @@
+{
+  "warningThresholdPercent": 80,
+  "criticalThresholdPercent": 90,
+  "monitoredDrives": ["C:", "D:"],
+  "logFile": "C:\\Logs\\disk-monitor.log"
+}
