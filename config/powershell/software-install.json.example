@@ -1,5 +1,7 @@
 {
   "packages": ["git", "vscode", "7zip", "notepadplusplus", "firefox"],
   "packageManager": "winget",
-  "logFile": "C:\\Logs\\software-install.log"
+  "logFile": "C:\\Logs\\software-install.log",
+  "hosts": ["SERVER01", "SERVER02"],
+  "credential": "domain\\admin"
 }
