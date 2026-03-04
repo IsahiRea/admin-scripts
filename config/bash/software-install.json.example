@@ -1,5 +1,8 @@
 {
   "packages": ["curl", "git", "htop", "vim", "tmux"],
   "update_first": true,
-  "log_file": "/var/log/software-install.log"
+  "log_file": "/var/log/software-install.log",
+  "hosts": ["192.168.1.10", "192.168.1.11"],
+  "ssh_user": "admin",
+  "ssh_key": "~/.ssh/id_rsa"
 }
