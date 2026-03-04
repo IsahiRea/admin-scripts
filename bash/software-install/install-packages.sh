@@ -62,9 +62,14 @@ preflight_checks() {
         exit 1
     fi
 
-    if [[ ! -f "$CONFIG_FILE" ]]; then
-        log ERROR "Config file not found: $CONFIG_FILE"
+    if [[ ! -f "$CONFIG_FILE" || ! -r "$CONFIG_FILE" ]]; then
+        log ERROR "Config file not found or not readable: $CONFIG_FILE"
         log ERROR "Copy the example: cp config/bash/software-install.json.example config/bash/software-install.json"
+        exit 1
+    fi
+
+    if ! jq empty "$CONFIG_FILE" 2>/dev/null; then
+        log ERROR "Invalid JSON in config file: $CONFIG_FILE"
         exit 1
     fi
 }
@@ -101,12 +106,13 @@ is_installed() {
     local package="$1"
     case "$PKG_MANAGER" in
         apt)
-            dpkg -s "$package" &>/dev/null
+            dpkg -s "$package" &>/dev/null && return 0 || return 1
             ;;
         yum|dnf)
-            rpm -q "$package" &>/dev/null
+            rpm -q "$package" &>/dev/null && return 0 || return 1
             ;;
     esac
+    return 1
 }
 
 install_package() {
