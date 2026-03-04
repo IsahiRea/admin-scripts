@@ -6,6 +6,8 @@ Desktop.ini
 # Editor/IDE
 .vscode/
 .idea/
+.claude/
+CLAUDE.md
 *.swp
 *.swo
 *~
@@ -17,6 +19,9 @@ Desktop.ini
 config/bash/*.json
 config/powershell/*.json
 !config/**/*.json.example
+
+# Archive
+docs/archive/
 
 # Temporary files
 *.tmp
