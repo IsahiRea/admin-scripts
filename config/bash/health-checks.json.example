@@ -2,5 +2,9 @@
   "services": ["sshd", "nginx", "docker"],
   "cpu_warning_percent": 80,
   "memory_warning_percent": 85,
-  "log_file": "/var/log/health-check.log"
+  "disk_warning_percent": 90,
+  "log_file": "/var/log/health-check.log",
+  "hosts": ["web-01", "web-02", "db-01"],
+  "ssh_user": "admin",
+  "ssh_key": "~/.ssh/id_rsa"
 }

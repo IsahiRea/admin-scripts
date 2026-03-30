@@ -2,5 +2,8 @@
   "services": ["Spooler", "W32Time", "WinRM"],
   "cpuWarningPercent": 80,
   "memoryWarningPercent": 85,
-  "logFile": "C:\\Logs\\health-check.log"
+  "diskWarningPercent": 90,
+  "logFile": "C:\\Logs\\health-check.log",
+  "hosts": ["WEB-01", "WEB-02", "DB-01"],
+  "credential": "DOMAIN\\admin"
 }
